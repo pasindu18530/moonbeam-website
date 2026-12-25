@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #faf7f2;
+  --color-ivory-dark: #f4eee4;
+  --color-cream: #efe6d7;
+  --color-beige: #e4d5be;
+  --color-chocolate: #2b1a12;
+  --color-cocoa: #493024;
+  --color-espresso: #1c100b;
+  --color-taupe: #624a3f;
+  --color-gold: #b8914f;
+  --color-gold-light: #d6b67d;
+  --color-gold-dark: #6b4c1a;
+  --color-crimson: #a83232;
+  --color-whatsapp: #14663e;
+  --color-whatsapp-dark: #0f4f30;
+
+  --font-serif: "Cormorant Garamond", "CormorantFallback", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@font-face {
+  font-family: "CormorantFallback";
+  src: local("Georgia"), local("Times New Roman");
+  size-adjust: 92%;
+  ascent-override: 96%;
+  descent-override: 24%;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-chocolate);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
